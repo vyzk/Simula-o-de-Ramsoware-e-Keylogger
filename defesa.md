@@ -1,6 +1,4 @@
-# 🛡️ Defesa, Mitigação e Boas Práticas
-
-Este documento reúne as principais medidas de prevenção e defesa estudadas no curso, aplicáveis tanto a ransomware quanto a keyloggers e malwares em geral.
+# Defesa, Mitigação e Boas Práticas
 
 ## 1. Camada Técnica
 
@@ -32,14 +30,6 @@ Este documento reúne as principais medidas de prevenção e defesa estudadas no
 6. Comunicar partes afetadas conforme exigências legais (ex.: LGPD, no Brasil).
 7. Realizar um **post-mortem**: identificar a causa raiz e corrigir a vulnerabilidade explorada.
 
-## 4. Checklist Rápido (uso pessoal)
-
-- [ ] Tenho backup atualizado e desconectado da rede?
-- [ ] Meu antivírus/sistema operacional está atualizado?
-- [ ] Uso autenticação multifator nas contas importantes?
-- [ ] Desconfio de anexos e links inesperados?
-- [ ] Tenho um plano básico do que fazer se for infectado?
-
 ## Conclusão
 
-A principal lição deste projeto é que a maioria dos ataques de ransomware e keylogger **não depende de técnicas extremamente sofisticadas**, mas sim da combinação entre **falhas humanas** (engenharia social, falta de atenção) e **falhas técnicas básicas não corrigidas** (falta de backup, sistemas desatualizados, ausência de MFA). Investir em conscientização e em práticas simples de higiene digital tem um retorno de segurança desproporcionalmente alto.
+A principal lição deste projeto é que a maioria dos ataques de ransomware e keylogger não depende de técnicas extremamente sofisticadas, mas sim da combinação entre falhas humanas e falhas técnicas básicas não corrigidas.
